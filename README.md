@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that explores popularity, genres, authors and reader behaviour in a sample of Goodreads reviews.
 
-!\[Popularity \& Controversy](screenshots/popularity.png)
+![Popularity and Controversy](G1.png)
 
 ## Project Overview
 
